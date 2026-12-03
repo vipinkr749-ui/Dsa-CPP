@@ -14,7 +14,7 @@ void insert(int idx,int val,stack<int>&s){
         t.pop();
     }
 }
-void print(stack<int>&s){
+void print(stack<int>s){
     while(!s.empty()){
         cout<<s.top()<<" ";
         s.pop();
